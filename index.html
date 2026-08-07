@@ -228,7 +228,7 @@ h2 i{font-style:italic;color:var(--accent)}
 
 <div class="foot">
   <span data-i18n="foot">Jardim da Penha · Vitória, ES — atendimento com hora marcada</span>
-  <span>Design &amp; código — João Marcos Saccani</span>
+  <span data-i18n="by">Design &amp; código — João Marcos Saccani</span>
 </div>
 
 <div class="scrim" id="scrim"></div>
@@ -262,7 +262,7 @@ const I18N={
   n1:"por série",n2:"reaproveitado",n3:"reposição",
   foot:"Jardim da Penha · Vitória, ES — atendimento com hora marcada",
   bag:"Sacola",total:"Total",go:"Finalizar no WhatsApp",empty:"Sua sacola está vazia.",
-  rm:"remover",wa:"Olá! Quero estas peças do Ateliê Sereno:"},
+  by:"Design &amp; código — João Marcos Saccani",rm:"remover",wa:"Olá! Quero estas peças do Ateliê Sereno:"},
  en:{tag:"Demo project · fictional brand built for portfolio",navP:"Pieces",navA:"Studio",
   tagline:"Short runs · Vitória, Brazil",h1:"Clothes that <i>follow</i> the body.",
   sub:"Every pattern starts on a real body, not a size chart. We cut few units and never repeat a print.",
@@ -273,7 +273,7 @@ const I18N={
   n1:"per run",n2:"reclaimed",n3:"restocks",
   foot:"Jardim da Penha · Vitória, Brazil — by appointment",
   bag:"Bag",total:"Total",go:"Check out on WhatsApp",empty:"Your bag is empty.",
-  rm:"remove",wa:"Hi! I'd like these pieces from Ateliê Sereno:"}
+  by:"Design &amp; code — João Marcos Saccani",rm:"remove",wa:"Hi! I'd like these pieces from Ateliê Sereno:"}
 };
 let LANG=new URLSearchParams(location.search).get("lang")||localStorage.getItem("lang")
         ||(navigator.language.startsWith("pt")?"pt":"en");
